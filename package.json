@@ -41,14 +41,14 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "verify:autopilot": "node --experimental-strip-types scripts/verify-autopilot.mjs",
-    "test:core": "node --experimental-strip-types --test src/lib/app-data/app-data.test.ts src/lib/app-data/readiness-schedule.test.ts src/lib/auth/gate-identity.test.ts src/lib/auth/sign-in-gate.test.ts src/lib/quantum/*.test.ts src/lib/osint/*.test.ts",
+    "test:core": "node --experimental-strip-types --test src/lib/app-data/app-data.test.ts src/lib/app-data/readiness-schedule.test.ts src/lib/auth/gate-identity.test.ts src/lib/auth/sign-in-gate.test.ts src/lib/auth/oauth-request.test.ts src/lib/quantum/*.test.ts src/lib/osint/*.test.ts",
     "test:platform": "node --test 'scripts/**/*.test.mjs'",
     "validate": "npm run test:core && npm run typecheck && npm run lint && npm run build:dev"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.5.4",
     "@hookform/resolvers": "^5.7.0",
-    "better-auth": "~1.6.30",
+    "better-auth": "~1.7.16",
     "jose": "6.2.9",
     "kysely": "^0.28.5",
     "pg": "^8.16.3",
@@ -76,7 +76,7 @@
     "@tailwindcss/vite": "^4.3.0",
     "@tanstack/react-query": "^5.101.0",
     "@tanstack/react-router": "^1.170.0",
-    "@tanstack/react-start": "^1.168.0",
+    "@tanstack/react-start": "^1.169.3",
     "@tanstack/react-table": "^8.21.0",
     "@tanstack/router-plugin": "^1.168.0",
     "class-variance-authority": "^0.7.1",
@@ -116,8 +116,8 @@
     "playwright": "^1.62.0",
     "prettier": "^3.4.0",
     "typescript": "^5.7.0",
-    "typescript-eslint": "^8.56.1",
-    "vite": "^8.2.0"
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.4"
   },
   "license": "UNLICENSED"
 }
